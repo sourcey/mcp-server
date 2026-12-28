@@ -1,5 +1,7 @@
 # Sourcey
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sourcey-mcp-server-aa36f87b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sourcey-mcp-server-aa36f87b)
+
 <img src="assets/sourcey-mark.png" alt="Sourcey mark" width="96" />
 
 Find evidence-backed startup credits and deals, inspect Agent Readiness report cards, and
